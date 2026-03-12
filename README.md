@@ -33,7 +33,7 @@ The VM was imported into VirtualBox and connected using a **Host-only network ad
 
 # Investigation Steps
 
-## Flag 1 – Hash Analysis
+## Flag 1 - Hash Analysis
 
 The challenge provided two cryptographic hashes:
 
@@ -52,7 +52,7 @@ This value represents **Flag 1**.
 
 ---
 
-## Flag 2 – FTP Enumeration
+## Flag 2 - FTP Enumeration
 
 An FTP server was available on the target system.
 
@@ -92,7 +92,7 @@ Flag 2 = 44
 
 ---
 
-## Flag 3 – Web Directory Enumeration
+## Flag 3 - Web Directory Enumeration
 
 <img width="923" height="123" alt="image" src="https://github.com/user-attachments/assets/7603869e-25dd-4191-9c62-12a7df51f712" />
 
@@ -139,7 +139,7 @@ Flag 3 = 66
 
 ---
 
-## Flag 4 – Network Port Scanning
+## Flag 4 - Network Port Scanning
 
 <img width="963" height="137" alt="image" src="https://github.com/user-attachments/assets/b46a372b-ff54-4a5e-8cb6-a41b7566c9bb" />
 
@@ -177,7 +177,7 @@ Flag 4 = 88
 
 ---
 
-## Flag 5 – Root Access
+## Flag 5 - Root Access
 
 <img width="951" height="126" alt="image" src="https://github.com/user-attachments/assets/70f7f77c-71ec-4048-b72a-cac4db8732fc" />
 
